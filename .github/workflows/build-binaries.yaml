@@ -6,7 +6,7 @@ jobs:
   build-linux:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
     - name: Cache node modules
       uses: actions/cache@v2
       env:
@@ -51,7 +51,7 @@ jobs:
   build-linux-arm32:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
     - name: Setup QEMU
       uses: docker/setup-qemu-action@v1
       with:
@@ -90,7 +90,7 @@ jobs:
   build-linux-arm64:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
     - name: Setup QEMU
       uses: docker/setup-qemu-action@v1
       with:
@@ -129,7 +129,7 @@ jobs:
   build-windows:
     runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v1
+    - uses: actions/checkout@v7
     - name: Get npm cache directory
       id: npm-cache
       run: |
@@ -168,7 +168,7 @@ jobs:
   build-darwin:
     runs-on: macos-latest
     steps:
-    - uses: actions/checkout@v1
+    - uses: actions/checkout@v7
     - name: Cache node modules
       uses: actions/cache@v2
       env:
